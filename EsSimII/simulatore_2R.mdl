@@ -1,0 +1,1710 @@
+Model {
+  Name			  "simulatore_2R"
+  Version		  5.0
+  SaveDefaultBlockParams  on
+  SampleTimeColors	  off
+  LibraryLinkDisplay	  "none"
+  WideLines		  off
+  ShowLineDimensions	  off
+  ShowPortDataTypes	  off
+  ShowLoopsOnError	  on
+  IgnoreBidirectionalLines off
+  ShowStorageClass	  off
+  ExecutionOrder	  off
+  RecordCoverage	  off
+  CovPath		  "/"
+  CovSaveName		  "covdata"
+  CovMetricSettings	  "dw"
+  CovNameIncrementing	  off
+  CovHtmlReporting	  on
+  covSaveCumulativeToWorkspaceVar on
+  CovSaveSingleToWorkspaceVar on
+  CovCumulativeVarName	  "covCumulativeData"
+  CovCumulativeReport	  off
+  DataTypeOverride	  "UseLocalSettings"
+  MinMaxOverflowLogging	  "UseLocalSettings"
+  MinMaxOverflowArchiveMode "Overwrite"
+  BlockNameDataTip	  off
+  BlockParametersDataTip  off
+  BlockDescriptionStringDataTip	off
+  ToolBar		  on
+  StatusBar		  on
+  BrowserShowLibraryLinks off
+  BrowserLookUnderMasks	  off
+  Created		  "Fri Dec 10 11:42:23 2010"
+  UpdateHistory		  "UpdateHistoryNever"
+  ModifiedByFormat	  "%<Auto>"
+  LastModifiedBy	  "Indri"
+  ModifiedDateFormat	  "%<Auto>"
+  LastModifiedDate	  "Mon Dec 13 10:12:14 2010"
+  ModelVersionFormat	  "1.%<AutoIncrement:27>"
+  ConfigurationManager	  "None"
+  SimParamPage		  "Solver"
+  LinearizationMsg	  "none"
+  Profile		  off
+  ParamWorkspaceSource	  "MATLABWorkspace"
+  AccelSystemTargetFile	  "accel.tlc"
+  AccelTemplateMakefile	  "accel_default_tmf"
+  AccelMakeCommand	  "make_rtw"
+  TryForcingSFcnDF	  off
+  ExtModeMexFile	  "ext_comm"
+  ExtModeBatchMode	  off
+  ExtModeTrigType	  "manual"
+  ExtModeTrigMode	  "normal"
+  ExtModeTrigPort	  "1"
+  ExtModeTrigElement	  "any"
+  ExtModeTrigDuration	  1000
+  ExtModeTrigHoldOff	  0
+  ExtModeTrigDelay	  0
+  ExtModeTrigDirection	  "rising"
+  ExtModeTrigLevel	  0
+  ExtModeArchiveMode	  "off"
+  ExtModeAutoIncOneShot	  off
+  ExtModeIncDirWhenArm	  off
+  ExtModeAddSuffixToVar	  off
+  ExtModeWriteAllDataToWs off
+  ExtModeArmWhenConnect	  on
+  ExtModeSkipDownloadWhenConnect off
+  ExtModeLogAll		  on
+  ExtModeAutoUpdateStatusClock on
+  BufferReuse		  on
+  RTWExpressionDepthLimit 5
+  SimulationMode	  "normal"
+  Solver		  "ode45"
+  SolverMode		  "Auto"
+  StartTime		  "0.0"
+  StopTime		  "tfine"
+  MaxOrder		  5
+  MaxStep		  "auto"
+  MinStep		  "auto"
+  MaxNumMinSteps	  "-1"
+  InitialStep		  "auto"
+  FixedStep		  "auto"
+  RelTol		  "1e-6"
+  AbsTol		  "auto"
+  OutputOption		  "RefineOutputTimes"
+  OutputTimes		  "[]"
+  Refine		  "1"
+  LoadExternalInput	  off
+  ExternalInput		  "[t, u]"
+  LoadInitialState	  off
+  InitialState		  "xInitial"
+  SaveTime		  on
+  TimeSaveName		  "tout"
+  SaveState		  off
+  StateSaveName		  "xout"
+  SaveOutput		  on
+  OutputSaveName	  "yout"
+  SaveFinalState	  off
+  FinalStateName	  "xFinal"
+  SaveFormat		  "Array"
+  Decimation		  "1"
+  LimitDataPoints	  on
+  MaxDataPoints		  "1000"
+  SignalLoggingName	  "sigsOut"
+  ConsistencyChecking	  "none"
+  ArrayBoundsChecking	  "none"
+  AlgebraicLoopMsg	  "warning"
+  BlockPriorityViolationMsg "warning"
+  MinStepSizeMsg	  "warning"
+  InheritedTsInSrcMsg	  "warning"
+  DiscreteInheritContinuousMsg "warning"
+  MultiTaskRateTransMsg	  "error"
+  SingleTaskRateTransMsg  "none"
+  CheckForMatrixSingularity "none"
+  IntegerOverflowMsg	  "warning"
+  Int32ToFloatConvMsg	  "warning"
+  ParameterDowncastMsg	  "error"
+  ParameterOverflowMsg	  "error"
+  ParameterPrecisionLossMsg "warning"
+  UnderSpecifiedDataTypeMsg "none"
+  UnnecessaryDatatypeConvMsg "none"
+  VectorMatrixConversionMsg "none"
+  InvalidFcnCallConnMsg	  "error"
+  SignalLabelMismatchMsg  "none"
+  UnconnectedInputMsg	  "warning"
+  UnconnectedOutputMsg	  "warning"
+  UnconnectedLineMsg	  "warning"
+  SfunCompatibilityCheckMsg "none"
+  RTWInlineParameters	  off
+  BlockReductionOpt	  on
+  BooleanDataType	  on
+  ConditionallyExecuteInputs on
+  ParameterPooling	  on
+  OptimizeBlockIOStorage  on
+  ZeroCross		  on
+  AssertionControl	  "UseLocalSettings"
+  ProdHWDeviceType	  "Microprocessor"
+  ProdHWWordLengths	  "8,16,32,32"
+  RTWSystemTargetFile	  "grt.tlc"
+  RTWTemplateMakefile	  "grt_default_tmf"
+  RTWMakeCommand	  "make_rtw"
+  RTWGenerateCodeOnly	  off
+  RTWRetainRTWFile	  off
+  TLCProfiler		  off
+  TLCDebug		  off
+  TLCCoverage		  off
+  TLCAssertion		  off
+  BlockDefaults {
+    Orientation		    "right"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    NamePlacement	    "normal"
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    ShowName		    on
+  }
+  BlockParameterDefaults {
+    Block {
+      BlockType		      Constant
+      Value		      "1"
+      VectorParams1D	      on
+      ShowAdditionalParam     off
+      OutDataTypeMode	      "Inherit from 'Constant value'"
+      OutDataType	      "sfix(16)"
+      ConRadixGroup	      "Use specified scaling"
+      OutScaling	      "2^0"
+    }
+    Block {
+      BlockType		      Derivative
+    }
+    Block {
+      BlockType		      FromFile
+      FileName		      "untitled.mat"
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Gain
+      Gain		      "1"
+      Multiplication	      "Element-wise(K.*u)"
+      ShowAdditionalParam     off
+      ParameterDataTypeMode   "Same as input"
+      ParameterDataType	      "sfix(16)"
+      ParameterScalingMode    "Best Precision: Matrix-wise"
+      ParameterScaling	      "2^0"
+      OutDataTypeMode	      "Same as input"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+    }
+    Block {
+      BlockType		      Inport
+      Port		      "1"
+      PortDimensions	      "-1"
+      SampleTime	      "-1"
+      ShowAdditionalParam     off
+      LatchInput	      off
+      DataType		      "auto"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      Interpolate	      on
+    }
+    Block {
+      BlockType		      Integrator
+      ExternalReset	      "none"
+      InitialConditionSource  "internal"
+      InitialCondition	      "0"
+      LimitOutput	      off
+      UpperSaturationLimit    "inf"
+      LowerSaturationLimit    "-inf"
+      ShowSaturationPort      off
+      ShowStatePort	      off
+      AbsoluteTolerance	      "auto"
+      ZeroCross		      on
+    }
+    Block {
+      BlockType		      MATLABFcn
+      MATLABFcn		      "sin"
+      OutputDimensions	      "-1"
+      OutputSignalType	      "auto"
+      Output1D		      on
+    }
+    Block {
+      BlockType		      Mux
+      Inputs		      "4"
+      DisplayOption	      "none"
+    }
+    Block {
+      BlockType		      Outport
+      Port		      "1"
+      OutputWhenDisabled      "held"
+      InitialOutput	      "[]"
+    }
+    Block {
+      BlockType		      Saturate
+      UpperLimit	      "0.5"
+      LowerLimit	      "-0.5"
+      LinearizeAsGain	      on
+      ZeroCross		      on
+    }
+    Block {
+      BlockType		      Scope
+      Floating		      off
+      ModelBased	      off
+      TickLabels	      "OneTimeTick"
+      ZoomMode		      "on"
+      Grid		      "on"
+      TimeRange		      "auto"
+      YMin		      "-5"
+      YMax		      "5"
+      SaveToWorkspace	      off
+      SaveName		      "ScopeData"
+      LimitDataPoints	      on
+      MaxDataPoints	      "5000"
+      Decimation	      "1"
+      SampleInput	      off
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      SubSystem
+      ShowPortLabels	      on
+      Permissions	      "ReadWrite"
+      RTWSystemCode	      "Auto"
+      RTWFcnNameOpts	      "Auto"
+      RTWFileNameOpts	      "Auto"
+      SimViewingDevice	      off
+      DataTypeOverride	      "UseLocalSettings"
+      MinMaxOverflowLogging   "UseLocalSettings"
+    }
+    Block {
+      BlockType		      Sum
+      IconShape		      "rectangular"
+      Inputs		      "++"
+      ShowAdditionalParam     off
+      InputSameDT	      on
+      OutDataTypeMode	      "Same as first input"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+    }
+    Block {
+      BlockType		      ToFile
+      Filename		      "untitled.mat"
+      MatrixName	      "ans"
+      Decimation	      "1"
+      SampleTime	      "-1"
+    }
+  }
+  AnnotationDefaults {
+    HorizontalAlignment	    "center"
+    VerticalAlignment	    "middle"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  LineDefaults {
+    FontName		    "Helvetica"
+    FontSize		    9
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  System {
+    Name		    "simulatore_2R"
+    Location		    [480, 104, 1441, 693]
+    Open		    on
+    ModelBrowserVisibility  off
+    ModelBrowserWidth	    200
+    ScreenColor		    "white"
+    PaperOrientation	    "landscape"
+    PaperPositionMode	    "auto"
+    PaperType		    "A4"
+    PaperUnits		    "centimeters"
+    ZoomFactor		    "100"
+    ReportName		    "simulink-default.rpt"
+    Block {
+      BlockType		      Scope
+      Name		      "Comando progettato & effettivo\nsu giunto 1"
+      Ports		      [1]
+      Position		      [625, 364, 655, 396]
+      Location		      [188, 365, 785, 881]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.17"
+      YMax		      "0.174"
+      SaveName		      "ScopeData6"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Comando progettato & effettivo\nsu giunto 2"
+      Ports		      [1]
+      Position		      [620, 509, 650, 541]
+      Location		      [803, 374, 1400, 890]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.17"
+      YMax		      "0.174"
+      SaveName		      "ScopeData7"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      FromFile
+      Name		      "Da file Riferimento giunto 1"
+      Position		      [110, 223, 195, 247]
+      FileName		      "riferimento1.mat"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      FromFile
+      Name		      "Da file Riferimento giunto 2"
+      Position		      [110, 368, 195, 392]
+      FileName		      "riferimento2.mat"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Errore giunto 1"
+      Ports		      [1]
+      Position		      [615, 84, 645, 116]
+      Location		      [181, 454, 776, 958]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.008963"
+      YMax		      "0.00896302"
+      SaveName		      "ScopeData4"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Errore giunto 2"
+      Ports		      [1]
+      Position		      [615, 444, 645, 476]
+      Location		      [795, 467, 1421, 977]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.0965"
+      YMax		      "0.0979"
+      SaveName		      "ScopeData5"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Manipolatore 2R"
+      Ports		      [2, 6]
+      Position		      [275, 161, 400, 449]
+      TreatAsAtomicUnit	      off
+      System {
+	Name			"Manipolatore 2R"
+	Location		[578, 598, 1197, 962]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Inport
+	  Name			  "Rif1"
+	  Position		  [85, 133, 115, 147]
+	}
+	Block {
+	  BlockType		  Inport
+	  Name			  "Rif2"
+	  Position		  [85, 193, 115, 207]
+	  Port			  "2"
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Modello dinamico"
+	  Ports			  [2, 6]
+	  Position		  [325, 95, 440, 215]
+	  TreatAsAtomicUnit	  off
+	  System {
+	    Name		    "Modello dinamico"
+	    Location		    [545, 405, 1528, 989]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u1"
+	      Position		      [60, 198, 90, 212]
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u2"
+	      Position		      [60, 268, 90, 282]
+	      Port		      "2"
+	    }
+	    Block {
+	      BlockType		      MATLABFcn
+	      Name		      "Eq. din. giunto 1"
+	      Position		      [465, 205, 525, 235]
+	      MATLABFcn		      "eq_din_1"
+	      OutputDimensions	      "1"
+	    }
+	    Block {
+	      BlockType		      MATLABFcn
+	      Name		      "Eq. din. giunto 2"
+	      Position		      [465, 285, 525, 315]
+	      MATLABFcn		      "eq_din_2"
+	      OutputDimensions	      "1"
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator"
+	      Ports		      [1, 1]
+	      Position		      [560, 205, 590, 235]
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator1"
+	      Ports		      [1, 1]
+	      Position		      [630, 145, 660, 175]
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator2"
+	      Ports		      [1, 1]
+	      Position		      [560, 285, 590, 315]
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator3"
+	      Ports		      [1, 1]
+	      Position		      [630, 345, 660, 375]
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      Ports		      [7, 1]
+	      Position		      [385, 129, 420, 391]
+	      ShowName		      off
+	      Inputs		      "7"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      Ports		      [2, 1]
+	      Position		      [365, 26, 370, 64]
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      Ports		      [2, 1]
+	      Position		      [380, 506, 385, 544]
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "Parametri del manipolatore:\nmasse, ine"
+"rzie, lunghezze, \ncoefficienti di attrito e gravità"
+	      Ports		      [0, 1]
+	      Position		      [190, 338, 240, 392]
+	      TreatAsAtomicUnit	      off
+	      System {
+		Name			"Parametri del manipolatore:\nmasse, i"
+"nerzie, lunghezze, \ncoefficienti di attrito e gravità"
+		Location		[22, 139, 520, 954]
+		Open			off
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		ZoomFactor		"100"
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  Ports			  [12, 1]
+		  Position		  [245, 33, 260, 682]
+		  ShowName		  off
+		  Inputs		  "12"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(10)"
+		  Position		  [145, 205, 175, 235]
+		  Value			  "Mb1"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(11)"
+		  Position		  [145, 260, 175, 290]
+		  Value			  "Mb2"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(12)"
+		  Position		  [145, 315, 175, 345]
+		  Value			  "Mm2"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(13)"
+		  Position		  [145, 370, 175, 400]
+		  Value			  "L1"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(14)"
+		  Position		  [145, 425, 175, 455]
+		  Value			  "Lc1"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(15)"
+		  Position		  [145, 480, 175, 510]
+		  Value			  "Lc2"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(16)"
+		  Position		  [145, 535, 175, 565]
+		  Value			  "f1"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(17)"
+		  Position		  [145, 590, 175, 620]
+		  Value			  "f2"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(18)"
+		  Position		  [145, 645, 175, 675]
+		  Value			  "g"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(7)"
+		  Position		  [145, 40, 175, 70]
+		  Value			  "Ia"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(8)"
+		  Position		  [145, 95, 175, 125]
+		  Value			  "Ib"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "u(9)"
+		  Position		  [145, 150, 175, 180]
+		  Value			  "Ic"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Parametri"
+		  Position		  [365, 353, 395, 367]
+		}
+		Line {
+		  SrcBlock		  "u(7)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+		Line {
+		  SrcBlock		  "u(8)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  SrcBlock		  "u(9)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  SrcBlock		  "u(18)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  12
+		}
+		Line {
+		  SrcBlock		  "u(17)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  11
+		}
+		Line {
+		  SrcBlock		  "u(16)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  10
+		}
+		Line {
+		  SrcBlock		  "u(15)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  9
+		}
+		Line {
+		  SrcBlock		  "u(14)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  8
+		}
+		Line {
+		  SrcBlock		  "u(13)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  7
+		}
+		Line {
+		  SrcBlock		  "u(12)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  6
+		}
+		Line {
+		  SrcBlock		  "u(11)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  5
+		}
+		Line {
+		  SrcBlock		  "u(10)"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  4
+		}
+		Line {
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  DstBlock		  "Parametri"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      Saturate
+	      Name		      "Saturazione a +/- 245"
+	      Position		      [225, 190, 255, 220]
+	      UpperLimit	      "245"
+	      LowerLimit	      "-245"
+	    }
+	    Block {
+	      BlockType		      Saturate
+	      Name		      "Saturazione a +/- 39.2"
+	      Position		      [225, 260, 255, 290]
+	      UpperLimit	      "39.2"
+	      LowerLimit	      "-39.2"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum"
+	      Ports		      [2, 1]
+	      Position		      [730, 150, 750, 170]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|++"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum1"
+	      Ports		      [2, 1]
+	      Position		      [730, 350, 750, 370]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|++"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "q1(0)"
+	      Position		      [680, 175, 710, 205]
+	      Value		      "q10"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "q2(0)"
+	      Position		      [680, 390, 710, 420]
+	      Value		      "q20"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "q1"
+	      Position		      [810, 153, 840, 167]
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "qdot1"
+	      Position		      [770, 213, 800, 227]
+	      Port		      "2"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "q2"
+	      Position		      [815, 353, 845, 367]
+	      Port		      "3"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "qdot2"
+	      Position		      [770, 293, 800, 307]
+	      Port		      "4"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Comando \ngiunto 1"
+	      Position		      [410, 38, 440, 52]
+	      Port		      "5"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Comando giunto 2"
+	      Position		      [425, 518, 455, 532]
+	      Port		      "6"
+	    }
+	    Line {
+	      SrcBlock		      "Eq. din. giunto 1"
+	      SrcPort		      1
+	      DstBlock		      "Integrator"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Integrator"
+	      SrcPort		      1
+	      Points		      [0, 0; 15, 0]
+	      Branch {
+		DstBlock		"qdot1"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -60]
+		Branch {
+		  DstBlock		  "Integrator1"
+		  DstPort		  1
+		}
+		Branch {
+		  Points		  [0, -60; -265, 0; 0, 90]
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Eq. din. giunto 2"
+	      SrcPort		      1
+	      DstBlock		      "Integrator2"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Integrator2"
+	      SrcPort		      1
+	      Points		      [0, 0; 10, 0]
+	      Branch {
+		DstBlock		"qdot2"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, 60]
+		Branch {
+		  DstBlock		  "Integrator3"
+		  DstPort		  1
+		}
+		Branch {
+		  Points		  [0, 50; -245, 0; 0, -80]
+		  DstBlock		  "Mux"
+		  DstPort		  6
+		}
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Parametri del manipolatore:\nmasse, ine"
+"rzie, lunghezze, \ncoefficienti di attrito e gravità"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      7
+	    }
+	    Line {
+	      SrcBlock		      "Integrator1"
+	      SrcPort		      1
+	      DstBlock		      "Sum"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "q1(0)"
+	      SrcPort		      1
+	      Points		      [25, 0]
+	      DstBlock		      "Sum"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Sum"
+	      SrcPort		      1
+	      Points		      [0, 0; 20, 0]
+	      Branch {
+		DstBlock		"q1"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -55; -415, 0; 0, 50]
+		DstBlock		"Mux"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Integrator3"
+	      SrcPort		      1
+	      DstBlock		      "Sum1"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "q2(0)"
+	      SrcPort		      1
+	      Points		      [25, 0]
+	      DstBlock		      "Sum1"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Sum1"
+	      SrcPort		      1
+	      Points		      [0, 0; 25, 0]
+	      Branch {
+		DstBlock		"q2"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, 95; -425, 0; 0, -160]
+		DstBlock		"Mux"
+		DstPort			5
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      Points		      [0, 0; 20, 0]
+	      Branch {
+		Points			[0, 40]
+		DstBlock		"Eq. din. giunto 2"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -40]
+		DstBlock		"Eq. din. giunto 1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "u1"
+	      SrcPort		      1
+	      Points		      [20, 0]
+	      Branch {
+		DstBlock		"Saturazione a +/- 245"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -170]
+		DstBlock		"Mux1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Saturazione a +/- 245"
+	      SrcPort		      1
+	      Points		      [0, 0; 50, 0]
+	      Branch {
+		Points			[0, 20]
+		DstBlock		"Mux"
+		DstPort			3
+	      }
+	      Branch {
+		Points			[0, -150]
+		DstBlock		"Mux1"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "u2"
+	      SrcPort		      1
+	      Points		      [25, 0]
+	      Branch {
+		DstBlock		"Saturazione a +/- 39.2"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, 240]
+		DstBlock		"Mux2"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Saturazione a +/- 39.2"
+	      SrcPort		      1
+	      Points		      [50, 0]
+	      Branch {
+		Points			[0, -15]
+		DstBlock		"Mux"
+		DstPort			4
+	      }
+	      Branch {
+		Points			[0, 260]
+		DstBlock		"Mux2"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      DstBlock		      "Comando \ngiunto 1"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      DstBlock		      "Comando giunto 2"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "controllo"
+	  Ports			  [4, 2]
+	  Position		  [170, 96, 295, 214]
+	  TreatAsAtomicUnit	  off
+	  System {
+	    Name		    "controllo"
+	    Location		    [627, 371, 1299, 742]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Pos1"
+	      Position		      [110, 103, 140, 117]
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Rif1"
+	      Position		      [110, 153, 140, 167]
+	      Port		      "2"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Pos2"
+	      Position		      [110, 278, 140, 292]
+	      Port		      "3"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Rif2"
+	      Position		      [110, 313, 140, 327]
+	      Port		      "4"
+	    }
+	    Block {
+	      BlockType		      Derivative
+	      Name		      "Derivative"
+	      Position		      [225, 20, 255, 50]
+	    }
+	    Block {
+	      BlockType		      Derivative
+	      Name		      "Derivative1"
+	      Position		      [225, 190, 255, 220]
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno base"
+	      Position		      [525, 92, 555, 128]
+	      Gain		      "Kb"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno elbow"
+	      Position		      [525, 267, 555, 303]
+	      Gain		      "Ke"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno posizione 1"
+	      Position		      [300, 88, 340, 132]
+	      Gain		      "KP1"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno posizione 2"
+	      Position		      [300, 263, 340, 307]
+	      Gain		      "KP2"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno velocità 1"
+	      Position		      [300, 13, 340, 57]
+	      Gain		      "KD1"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Guadagno velocità 2"
+	      Position		      [300, 183, 340, 227]
+	      Gain		      "KD2"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum"
+	      Ports		      [2, 1]
+	      Position		      [170, 100, 190, 120]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|-+"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum1"
+	      Ports		      [2, 1]
+	      Position		      [390, 100, 410, 120]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "++|"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum2"
+	      Ports		      [2, 1]
+	      Position		      [170, 275, 190, 295]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|-+"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum3"
+	      Ports		      [2, 1]
+	      Position		      [390, 275, 410, 295]
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "++|"
+	      InputSameDT	      off
+	      OutDataTypeMode	      "Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "rad2Volt"
+	      Position		      [450, 88, 490, 132]
+	      Gain		      "Gv"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "rad2volt"
+	      Position		      [450, 263, 490, 307]
+	      Gain		      "Gv"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "u1"
+	      Position		      [595, 103, 625, 117]
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "u2"
+	      Position		      [590, 278, 620, 292]
+	      Port		      "2"
+	    }
+	    Line {
+	      SrcBlock		      "Pos1"
+	      SrcPort		      1
+	      DstBlock		      "Sum"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Rif1"
+	      SrcPort		      1
+	      Points		      [35, 0]
+	      DstBlock		      "Sum"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Sum"
+	      SrcPort		      1
+	      Points		      [0, 0]
+	      Branch {
+		DstBlock		"Guadagno posizione 1"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -75]
+		DstBlock		"Derivative"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Derivative"
+	      SrcPort		      1
+	      DstBlock		      "Guadagno velocità 1"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno posizione 1"
+	      SrcPort		      1
+	      DstBlock		      "Sum1"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno velocità 1"
+	      SrcPort		      1
+	      Points		      [55, 0]
+	      DstBlock		      "Sum1"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Sum1"
+	      SrcPort		      1
+	      DstBlock		      "rad2Volt"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Rif2"
+	      SrcPort		      1
+	      Points		      [35, 0]
+	      DstBlock		      "Sum2"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Sum2"
+	      SrcPort		      1
+	      Points		      [0, 0]
+	      Branch {
+		DstBlock		"Guadagno posizione 2"
+		DstPort			1
+	      }
+	      Branch {
+		Points			[0, -80]
+		DstBlock		"Derivative1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      SrcBlock		      "Derivative1"
+	      SrcPort		      1
+	      DstBlock		      "Guadagno velocità 2"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno posizione 2"
+	      SrcPort		      1
+	      DstBlock		      "Sum3"
+	      DstPort		      2
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno velocità 2"
+	      SrcPort		      1
+	      Points		      [55, 0]
+	      DstBlock		      "Sum3"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Sum3"
+	      SrcPort		      1
+	      DstBlock		      "rad2volt"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Pos2"
+	      SrcPort		      1
+	      DstBlock		      "Sum2"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "rad2Volt"
+	      SrcPort		      1
+	      DstBlock		      "Guadagno base"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno base"
+	      SrcPort		      1
+	      DstBlock		      "u1"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "rad2volt"
+	      SrcPort		      1
+	      DstBlock		      "Guadagno elbow"
+	      DstPort		      1
+	    }
+	    Line {
+	      SrcBlock		      "Guadagno elbow"
+	      SrcPort		      1
+	      DstBlock		      "u2"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "q1"
+	  Position		  [535, 78, 565, 92]
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "qdot1"
+	  Position		  [535, 118, 565, 132]
+	  Port			  "2"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "q2"
+	  Position		  [535, 148, 565, 162]
+	  Port			  "3"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "qdot2"
+	  Position		  [535, 188, 565, 202]
+	  Port			  "4"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "comando giunto 1"
+	  Position		  [540, 228, 570, 242]
+	  Port			  "5"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "comando giunto 2"
+	  Position		  [540, 268, 570, 282]
+	  Port			  "6"
+	}
+	Line {
+	  SrcBlock		  "controllo"
+	  SrcPort		  1
+	  DstBlock		  "Modello dinamico"
+	  DstPort		  1
+	}
+	Line {
+	  SrcBlock		  "controllo"
+	  SrcPort		  2
+	  DstBlock		  "Modello dinamico"
+	  DstPort		  2
+	}
+	Line {
+	  SrcBlock		  "Rif1"
+	  SrcPort		  1
+	  DstBlock		  "controllo"
+	  DstPort		  2
+	}
+	Line {
+	  SrcBlock		  "Rif2"
+	  SrcPort		  1
+	  DstBlock		  "controllo"
+	  DstPort		  4
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  1
+	  Points		  [35, 0; 0, -20]
+	  Branch {
+	    DstBlock		    "q1"
+	    DstPort		    1
+	  }
+	  Branch {
+	    Points		    [0, -25; -325, 0]
+	    DstBlock		    "controllo"
+	    DstPort		    1
+	  }
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  4
+	  Points		  [40, 0; 0, 30]
+	  DstBlock		  "qdot2"
+	  DstPort		  1
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  5
+	  Points		  [20, 0; 0, 50]
+	  DstBlock		  "comando giunto 1"
+	  DstPort		  1
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  6
+	  Points		  [10, 0; 0, 70]
+	  DstBlock		  "comando giunto 2"
+	  DstPort		  1
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  2
+	  DstBlock		  "qdot1"
+	  DstPort		  1
+	}
+	Line {
+	  SrcBlock		  "Modello dinamico"
+	  SrcPort		  3
+	  Points		  [50, 0]
+	  Branch {
+	    Points		    [0, 10]
+	    DstBlock		    "q2"
+	    DstPort		    1
+	  }
+	  Branch {
+	    Points		    [0, -110; -370, 0; 0, 135]
+	    DstBlock		    "controllo"
+	    DstPort		    3
+	  }
+	}
+      }
+    }
+    Block {
+      BlockType		      Mux
+      Name		      "Mux"
+      Ports		      [2, 1]
+      Position		      [500, 171, 505, 209]
+      ShowName		      off
+      Inputs		      "2"
+      DisplayOption	      "bar"
+    }
+    Block {
+      BlockType		      Mux
+      Name		      "Mux1"
+      Ports		      [2, 1]
+      Position		      [500, 296, 505, 334]
+      ShowName		      off
+      Inputs		      "2"
+      DisplayOption	      "bar"
+    }
+    Block {
+      BlockType		      Mux
+      Name		      "Mux2"
+      Ports		      [2, 1]
+      Position		      [685, 246, 690, 284]
+      ShowName		      off
+      Inputs		      "2"
+      DisplayOption	      "bar"
+    }
+    Block {
+      BlockType		      Sum
+      Name		      "Sum"
+      Ports		      [2, 1]
+      Position		      [530, 90, 550, 110]
+      ShowName		      off
+      IconShape		      "round"
+      Inputs		      "|+-"
+      InputSameDT	      off
+      OutDataTypeMode	      "Inherit via internal rule"
+    }
+    Block {
+      BlockType		      Sum
+      Name		      "Sum1"
+      Ports		      [2, 1]
+      Position		      [530, 450, 550, 470]
+      ShowName		      off
+      IconShape		      "round"
+      Inputs		      "|+-"
+      InputSameDT	      off
+      OutDataTypeMode	      "Inherit via internal rule"
+    }
+    Block {
+      BlockType		      ToFile
+      Name		      "To File"
+      Position		      [720, 250, 795, 280]
+      Filename		      "test1.mat"
+      MatrixName	      "dati_sim"
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "q1 & qrif1"
+      Ports		      [1]
+      Position		      [615, 174, 645, 206]
+      Location		      [181, 222, 776, 739]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "-1.38778e-017"
+      YMax		      "0.175"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "q2 & qrif2"
+      Ports		      [1]
+      Position		      [620, 299, 650, 331]
+      Location		      [784, 224, 1381, 740]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.17"
+      YMax		      "0.174"
+      SaveName		      "ScopeData2"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "qdot1"
+      Ports		      [1]
+      Position		      [475, 234, 505, 266]
+      Location		      [188, 365, 512, 604]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      YMin		      "0.0965"
+      YMax		      "0.0979"
+      SaveName		      "ScopeData1"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "qdot2"
+      Ports		      [1]
+      Position		      [485, 404, 515, 436]
+      Location		      [188, 365, 512, 604]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		SelectedSignals
+	axes1			""
+      }
+      SaveName		      "ScopeData3"
+      DataFormat	      "StructureWithTime"
+      LimitDataPoints	      off
+    }
+    Line {
+      SrcBlock		      "Da file Riferimento giunto 1"
+      SrcPort		      1
+      Points		      [0, 0; 30, 0]
+      Branch {
+	DstBlock		"Manipolatore 2R"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, -90; 225, 0]
+	Branch {
+	  Points		  [0, 55]
+	  DstBlock		  "Mux"
+	  DstPort		  2
+	}
+	Branch {
+	  Points		  [0, -45]
+	  DstBlock		  "Sum"
+	  DstPort		  1
+	}
+      }
+    }
+    Line {
+      SrcBlock		      "Da file Riferimento giunto 2"
+      SrcPort		      1
+      Points		      [10, 0; 20, 0]
+      Branch {
+	DstBlock		"Manipolatore 2R"
+	DstPort			2
+      }
+      Branch {
+	Points			[0, 110; 230, 0; 0, -30]
+	Branch {
+	  Points		  [0, -135]
+	  DstBlock		  "Mux1"
+	  DstPort		  2
+	}
+	Branch {
+	  DstBlock		  "Sum1"
+	  DstPort		  1
+	}
+      }
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      2
+      Points		      [0, 20]
+      DstBlock		      "qdot1"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      4
+      Points		      [35, 0; 0, 90]
+      DstBlock		      "qdot2"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Mux"
+      SrcPort		      1
+      Points		      [70, 0; 0, 0]
+      Branch {
+	DstBlock		"q1 & qrif1"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, 65]
+	DstBlock		"Mux2"
+	DstPort			1
+      }
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      3
+      Points		      [0, 25; 20, 0]
+      Branch {
+	Points			[0, 0]
+	DstBlock		"Mux1"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, 200; 115, 0]
+	DstBlock		"Sum1"
+	DstPort			2
+      }
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      1
+      Points		      [65, 0; 0, 0]
+      Branch {
+	DstBlock		"Mux"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, -15; 70, 0]
+	DstBlock		"Sum"
+	DstPort			2
+      }
+    }
+    Line {
+      SrcBlock		      "Mux1"
+      SrcPort		      1
+      Points		      [65, 0; 0, 0]
+      Branch {
+	DstBlock		"q2 & qrif2"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, -40]
+	DstBlock		"Mux2"
+	DstPort			2
+      }
+    }
+    Line {
+      SrcBlock		      "Sum"
+      SrcPort		      1
+      DstBlock		      "Errore giunto 1"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Sum1"
+      SrcPort		      1
+      DstBlock		      "Errore giunto 2"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Mux2"
+      SrcPort		      1
+      DstBlock		      "To File"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      5
+      DstBlock		      "Comando progettato & effettivo\nsu giunto 1"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Manipolatore 2R"
+      SrcPort		      6
+      Points		      [40, 0; 0, 95]
+      DstBlock		      "Comando progettato & effettivo\nsu giunto 2"
+      DstPort		      1
+    }
+  }
+}
